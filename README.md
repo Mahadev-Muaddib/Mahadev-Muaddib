@@ -1,10 +1,15 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/nightfall.png">
-  <img width="100%" src="./assets/nightfall.gif" alt="Mahadev Ajith, also known as Muaddib. Twin moons hang over amber dunes beneath a moving star field.">
+  <img width="100%" src="./assets/nightfall.gif" alt="Mahadev Ajith, aspiring aerospace engineer. A sandworm breaches the dunes as a tremor crosses the readout.">
 </picture>
 
-### Hey, I’m Mahadev 👋
+### Hey, I’m Mahadev.
 
-I’m a student from Kerala with my sights set on aerospace engineering. I like figuring out how things fly, learning Japanese one line of hiragana at a time, and getting *way* too invested in the politics of Arrakis.
+I’m a student from Kerala. I like figuring out how things fly, writing Python, and learning just enough Japanese to sound out the next word. Ask me about the politics of *Dune* and we’ll be here a while.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/wormsign.png">
+  <img width="100%" src="./assets/wormsign.gif" alt="Wormsign. A sandworm follows my GitHub contribution calendar, eating each active day along its route.">
+</picture>
 
 [mahadevajith.me ↗](https://mahadevajith.me)
